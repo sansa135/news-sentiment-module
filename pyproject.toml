@@ -1,0 +1,9 @@
+[project]
+name = "news-nlp"
+version = "0.1.0"
+description = "Financial News NLP / Sentiment module (Member 3) - AI Financial Risk & Investment Copilot"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
